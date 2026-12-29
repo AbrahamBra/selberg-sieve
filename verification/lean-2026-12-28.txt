@@ -1,0 +1,140 @@
+== Harmonique
+Harmonique.lean:545:8: warning: declaration uses `sorry`
+Harmonique.lean:550:8: warning: declaration uses `sorry`
+== SelbergN
+== LienQ
+'LienQ.Q_eq_Del' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PolyA
+== LinA
+'LinA.E_mulL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinA.Dop_mulL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinA.ev_mulL' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Bonf
+'Bonf.masque_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bonf.E_cP' depends on axioms: [propext, Classical.choice, Quot.sound]
+== BonfE
+'Bonf.masque_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bonf.Wt_Up_Um' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Masque41
+'Bonf.lemme_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Densite
+'Densite.harm_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Densite.sum_b_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Densite.t_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Densite.fenetre' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Selecteur
+'Selecteur.lemme_4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selecteur.lemme_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selecteur.Gpm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Moments
+'Selecteur.E_fP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selecteur.Supp_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Penalites
+'Penal.E_R2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Penal.E_R4_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Penal.E_R3_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Penal.R3_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Penal.Wt_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Penal.Supp_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Occur
+'Occur.sum_subsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Occur.T_prof' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Assemblage
+'SelbergN.somme_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelbergN.Q_ge_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Pont
+'Pont.hM_of_R1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pont.bords_of_R2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pont.susp_of_R4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pont.penal3_of_R3' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Pont2
+'Pont2.hcount_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pont2.sel_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pont2.Q_carre' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Riemann
+'Riemann.sum_pow_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Riemann.sum_pow_dn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Riemann.bandS_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Riemann.bandS_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Marge
+'Marge.sm_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marge.mom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marge.cZW_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marge.sm_cC_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marge.sm_cH_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marge.marge' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PhiV
+'PhiV.lemme_4_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhiV.lemme_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Corr
+'Corr.Wt_Psum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corr.ev_Psum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corr.ev_Psum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corr.E_Psum' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Gain
+'Gain.crochet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gain.Hs_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gain.Hs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Sel
+'Sel.ev_loc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sel.supp_sel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sel.nonneg_sel' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Final
+'Final.E_R_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Final.T_v_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Final.corr_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PenNum
+'PenNum.pen_num' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Concret1
+'Concret.lamY_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Concret.log10_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Concret.choose_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Concret2
+'Concret.grand' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Lambdas
+'Lambdas.band_lam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lambdas.lamI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lambdas.lamL' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Marquage52Num
+'Marquage52Num.facteur_abstrait' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marquage52Num.facteur_second_marquage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marquage52Num.faux_si_J_grand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marquage52Num.contre_exemple_J_centieme' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Concret3
+'Concret.corr_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Reduction
+'Harmonique.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Harmonique.selberg_N_dim2_de_correcteur' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Creux
+'Creux.card_le_sv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Creux.lemme_6_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Suspects
+'Suspects.prop_6_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Suspects6Num
+'Suspects6Num.hcond_chiffre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Suspects6Num.suspects_chiffre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Suspects6Num.comptage_generique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Suspects6Num.suspects_chiffre_fort' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Fermeture
+'Fermeture.selberg_N_dim2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Bern
+== Prof
+== CribleDef
+== Couplage
+== Petits
+== ArithB
+== Principal
+== Bandes
+== Borne
+== Limite
+== Coro
+== PontDual
+== TheoremeB
+'CribleB.theoreme_B_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CribleB.theoreme_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CribleB.F2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CribleB.dual_de_correcteur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CribleB.hypDual_prouve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CribleB.Dtriv_Omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CribleB.CribleMaj_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CribleB.crible_lineaire' depends on axioms: [propext, Classical.choice, Quot.sound]
